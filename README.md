@@ -36,7 +36,7 @@ Este repositório reúne cursos concluídos, certificados disponíveis e materia
 
 ## Sobre os certificados
 
-O certificado do curso de Git e GitHub da Geek University foi publicado em [certificates/](certificates/git-github-geek-university.pdf). Nas páginas consultadas, não encontrei os PDFs dos demais cursos. Quando outros certificados forem adicionados à pasta certificates/, inclua os links correspondentes na coluna **Certificado**.
+O certificado do curso de Git e GitHub da Geek University foi publicado em [certificates/](certificates/git-github-geek-university.pdf). Nas outras páginas localizadas, encontrei PDFs de material de aula, mas não outros certificados. Quando outros certificados forem adicionados à pasta certificates/, inclua os links correspondentes na coluna **Certificado**.
 
 ## Contato
 
