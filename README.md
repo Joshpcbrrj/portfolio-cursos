@@ -2,7 +2,7 @@
 
 > Aprendizado contínuo em desenvolvimento de software, com foco em back-end Java, fundamentos de programação e ferramentas de desenvolvimento.
 
-Este repositório reúne cursos concluídos, certificates disponíveis e materiais de estudo que estou transformando em livros com a Syllabook. Os links de resumo podem ser preenchidos conforme cada livro for publicado.
+Este repositório reúne cursos concluídos, certificados disponíveis e materiais de estudo que estou transformando em livros com a Syllabook. Os links de resumo podem ser preenchidos conforme cada livro for publicado.
 
 ## Em destaque
 
@@ -34,9 +34,9 @@ Este repositório reúne cursos concluídos, certificates disponíveis e materia
 - **Certificado** leva ao PDF guardado neste repositório quando o arquivo estiver disponível.
 - Os PDFs ficam na pasta [certificates/](certificates/). Os resumos locais podem ser adicionados em [resumos/](resumos/).
 
-## Sobre os certificates
+## Sobre os certificados
 
-O certificado do curso de Git e GitHub da Geek University foi publicado em [certificates/](certificates/git-github-geek-university.pdf). Nas páginas consultadas, não encontrei os PDFs dos demais cursos. Quando outros certificates forem adicionados à pasta certificates/, inclua os links correspondentes na coluna **Certificado**.
+O certificado do curso de Git e GitHub da Geek University foi publicado em [certificates/](certificates/git-github-geek-university.pdf). Nas páginas consultadas, não encontrei os PDFs dos demais cursos. Quando outros certificados forem adicionados à pasta certificates/, inclua os links correspondentes na coluna **Certificado**.
 
 ## Contato
 
