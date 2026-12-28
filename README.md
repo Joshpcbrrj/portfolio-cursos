@@ -25,8 +25,6 @@ Este repositório reúne cursos concluídos, certificados disponíveis e materia
 | Algoritmos e Lógica de Programação do básico ao avançado | Geek University · Udemy | Algoritmos e lógica com pseudocódigo, Python, Java e C | [Livro publicado](https://github.com/Joshpcbrrj/biblioteca-de-estudos/tree/main/programacao/geek-university-logica) | A adicionar |
 | Git e GitHub Essencial para o Desenvolvedor | Geek University · Udemy | Versionamento, branches, histórico, repositórios remotos e pull requests | A adicionar | [PDF](certificates/git-github-geek-university.pdf) |
 | Java completo (Programação orientada a objetos + projetos) | Nélio Alves · Udemy | Java, estruturas de controle, orientação a objetos, arrays e listas | A adicionar | A adicionar |
-| Git e GitHub essencial | Syllabook | Do primeiro commit ao pull request, praticando em um projeto | [Livro publicado](https://joshpcbrrj.github.io/biblioteca-syllabook/improved-materials/git-e-github-essencial/) · [EPUB](https://github.com/Joshpcbrrj/biblioteca-syllabook/releases/download/epubs/git-e-github-essencial.epub) | A adicionar |
-| WSL do zero | Syllabook | Linux no Windows para desenvolvimento, terminal, ferramentas e projetos | [Livro publicado](https://joshpcbrrj.github.io/biblioteca-syllabook/improved-materials/wsl-do-zero/) · [EPUB](https://github.com/Joshpcbrrj/biblioteca-syllabook/releases/download/epubs/wsl-do-zero.epub) | A adicionar |
 
 ## Como navegar
 
